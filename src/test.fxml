@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="300" prefWidth="400" spacing="15" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+   <Button mnemonicParsing="false" text="Hi" />
+
+    <Label style="-fx-font-size: 22px;" text="Hello, Scene !" />
+
+    <TextField promptText="Enter your name" />
+
+    <Button text="Click Me" />
+
+</VBox>
