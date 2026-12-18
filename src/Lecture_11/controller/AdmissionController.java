@@ -145,6 +145,15 @@ public class AdmissionController implements Initializable {
 
     @FXML
     public void clear() {
+        this.TF_Name.setText(null);
+        this.TF_Level.setText(null);
+        this.TF_GPA.setText(null);
+        this.TF_Id.setText(null);
+        this.IV_StudentImage.setImage(null);
+        this.CB_Major.setValue(null);
+        this.gender.selectToggle(null);
+        this.TA_Notes.setText(null);
+        this.DP_BirthDate.getEditor().setText(null);
     }
 
     @FXML
