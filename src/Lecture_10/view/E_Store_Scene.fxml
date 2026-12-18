@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ButtonBar?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="686.0" prefWidth="967.0" style="-fx-background-color: #F5F3ED;" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Lecture_10.controller.StoreController">
+    <children>
+        <Pane layoutX="335.0" layoutY="14.0" prefHeight="80.0" prefWidth="967.0" style="-fx-background-color: #123C35;" AnchorPane.bottomAnchor="606.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <children>
+                <Label fx:id="label_title" alignment="CENTER" layoutX="378.0" layoutY="18.0" text="|E_Store|" textFill="#6EE7B7">
+                    <font>
+                        <Font name="System Bold" size="29.0" />
+                    </font>
+                </Label>
+            </children>
+        </Pane>
+
+        <VBox layoutY="79.0" prefHeight="558.0" prefWidth="236.0" spacing="15.0" style="-fx-background-color: #E4EEE8;" AnchorPane.leftAnchor="0.0">
+            <children>
+                <TextField fx:id="TF_Id" promptText="Enter Id" style="-fx-background-radius: 7;-fx-border-radius: 7;-fx-border-color: #B5CFC2;-fx-background-color: white;" />
+                <TextField fx:id="TF_Name" promptText="Enter Name" style="-fx-background-radius: 7;-fx-border-radius: 7;-fx-border-color: #B5CFC2;-fx-background-color: white;" />
+                <TextField fx:id="TF_Age" promptText="Enter Age" style="-fx-background-radius: 7;-fx-border-radius: 7;-fx-border-color: #B5CFC2;-fx-background-color: white;" />
+                <HBox alignment="CENTER" prefHeight="36.0" prefWidth="160.0" spacing="10.0">
+                    <children>
+                        <RadioButton fx:id="RB_Gender_male" mnemonicParsing="false" text="Male" textFill="#123C35">
+                            <padding>
+                                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                            </padding>
+                            <toggleGroup>
+                                <ToggleGroup fx:id="gender" />
+                            </toggleGroup>
+                        </RadioButton>
+                        <RadioButton fx:id="RB_Gender_female" mnemonicParsing="false" text="Female" textFill="#123C35" toggleGroup="$gender">
+                            <padding>
+                                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+                            </padding>
+                        </RadioButton>
+                    </children>
+                    <padding>
+                        <Insets bottom="8.0" left="8.0" right="8.0" top="8.0" />
+                    </padding>
+                </HBox>
+                <TextField fx:id="TF_Address" promptText="Enter Address" style="-fx-background-radius: 7;-fx-border-radius: 7;-fx-border-color: #B5CFC2;-fx-background-color: white;" />
+            </children>
+            <padding>
+                <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+            </padding>
+        </VBox>
+
+        <TableView layoutX="236.0" layoutY="79.0" prefHeight="558.0" prefWidth="731.0" style="-fx-background-color: #FFFFFF;-fx-border-color: #D5E3DA;-fx-border-width: 1;" AnchorPane.rightAnchor="0.0">
+            <columns>
+                <TableColumn fx:id="Table_Colums_Id" prefWidth="75.0" text="Id" />
+                <TableColumn fx:id="Table_Colums_Name" prefWidth="108.0" text="Name" />
+                <TableColumn fx:id="Table_Colums_Age" prefWidth="87.5" text="Age" />
+                <TableColumn fx:id="Table_Colums_Address" prefWidth="111.5" text="Address" />
+            </columns>
+        </TableView>
+        <ButtonBar layoutX="615.0" layoutY="637.0" prefHeight="50.0" prefWidth="352.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="636.0">
+            <buttons>
+                <Button fx:id="button_exit" mnemonicParsing="false" onAction="#exit" style="-fx-background-color: #DC4C4C;-fx-text-fill: white;-fx-background-radius: 7;-fx-font-weight: bold;-fx-cursor: hand;" text="Exit">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+
+                <Button fx:id="button_clear" mnemonicParsing="false" onAction="#clear" style="-fx-background-color: #D97706;-fx-text-fill: white;-fx-background-radius: 7;-fx-font-weight: bold;-fx-cursor: hand;" text="Clear">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <Button fx:id="button_edit" mnemonicParsing="false" onAction="#edit" style="-fx-background-color: #0D9488;-fx-text-fill: white;-fx-background-radius: 7;-fx-font-weight: bold;-fx-cursor: hand;" text="Edit">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+                <Button fx:id="button_save" mnemonicParsing="false" onAction="#save" style="-fx-background-color: #047857;-fx-text-fill: white;-fx-background-radius: 7;-fx-font-weight: bold;-fx-cursor: hand;" text="Save">
+                    <font>
+                        <Font name="System Bold" size="15.0" />
+                    </font>
+                </Button>
+            </buttons>
+            <padding>
+                <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+            </padding>
+        </ButtonBar>
+    </children>
+</AnchorPane>
